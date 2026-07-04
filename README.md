@@ -5,8 +5,6 @@ a simple CounterStrikeSharp plugin for tracking thrown nades with your camera
 
 Pressing the button binded to `+reload` will transfer the player camera to nade chase mode, tracking the live grenade.
 
-**!todo:** *user programmable camera trigger*
-
 ## Requirements
 
 - CS2 Dedicated Server
@@ -15,13 +13,23 @@ Pressing the button binded to `+reload` will transfer the player camera to nade 
 
 ## Installation
 
-**!todo:** *add release zip/dll*
+- Download the [latest release](https://github.com/staticvalley/CS2-NadeFollowCamera/releases)
+- Copy to the servers `csgo` directory
+- Unzip the contents
+
+## Acknowledgements
+
+- [CS2-External-View](https://github.com/spitice/cs2-external-view) by spitice & 2vg
+    - Third-person detached camera design (ie. BaseChaseCamera.cs)
+
+- [CS2-Practice-Mod](https://github.com/TPP-cs/Serex-CS2-Practice-Mod) by Serex
+    - General plugin design/structure, registering listeners
 
 ## Credits
 
 **Author**: @staticvalley
 
-**Version**: 0.1.0
+**Version**: 1.0.0
 
 *Compatible with latest CS2 Updates*
 
